@@ -1,0 +1,6 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "copper-lcsc")(type "KiCad")(uri "${KIPRJMOD}/libs/copper-lcsc.pretty")(options "")(descr "LCSC/JLCPCB parts imported by Copper (source: JLCEDA/EasyEDA Official Library)"))
+  (lib (name "MountingHole") (type "KiCad") (uri "${KICAD10_FOOTPRINT_DIR}/MountingHole.pretty") (options "") (descr "Mechanical fasteners"))
+  (lib (name "Capacitor_THT") (type "KiCad") (uri "${KICAD10_FOOTPRINT_DIR}/Capacitor_THT.pretty") (options "") (descr "Through-hole capacitors"))
+)

@@ -1,0 +1,20 @@
+# KiCad local / generated
+*-backups/
+*.kicad_prl
+*.lck
+fp-info-cache
+~*
+_*.kicad_pcb
+_*.kicad_sch
+*.kicad_pcb-bak
+*.kicad_sch-bak
+
+# Local editor / tool history
+.history/
+.copper/
+copper-out/
+
+# OS
+Thumbs.db
+Desktop.ini
+.DS_Store
