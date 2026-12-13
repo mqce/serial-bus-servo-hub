@@ -4480,12 +4480,6 @@
 		(uuid "da40dd1f-8024-5673-b789-b0fced5b2145")
 	)
 	(junction
-		(at 182.88 114.3)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "e5165a31-92c5-564f-8cdd-53515a9050b2")
-	)
-	(junction
 		(at 213.36 68.58)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -4493,7 +4487,7 @@
 	)
 	(wire
 		(pts
-			(xy 198.12 119.38) (xy 208.28 119.38)
+			(xy 198.12 114.3) (xy 208.28 114.3)
 		)
 		(stroke
 			(width 0)
@@ -4933,6 +4927,16 @@
 	)
 	(wire
 		(pts
+			(xy 208.28 119.38) (xy 200.66 119.38)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "835b72d6-0cf5-4e9b-8f28-a3d03bee0d2e")
+	)
+	(wire
+		(pts
 			(xy 91.44 100.33) (xy 96.52 100.33)
 		)
 		(stroke
@@ -4943,7 +4947,7 @@
 	)
 	(wire
 		(pts
-			(xy 195.58 121.92) (xy 207.01 121.92)
+			(xy 195.58 111.76) (xy 207.01 111.76)
 		)
 		(stroke
 			(width 0)
@@ -5173,16 +5177,6 @@
 	)
 	(wire
 		(pts
-			(xy 182.88 114.3) (xy 208.28 114.3)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "bf77c20a-2352-527d-b827-184ac31b20af")
-	)
-	(wire
-		(pts
 			(xy 57.15 92.71) (xy 73.66 92.71)
 		)
 		(stroke
@@ -5253,6 +5247,16 @@
 	)
 	(wire
 		(pts
+			(xy 208.28 116.84) (xy 205.74 116.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ce97a1c4-7d12-4ca3-b6f5-fa799df1a295")
+	)
+	(wire
+		(pts
 			(xy 208.28 86.36) (xy 208.28 87.63)
 		)
 		(stroke
@@ -5293,7 +5297,7 @@
 	)
 	(wire
 		(pts
-			(xy 207.01 121.92) (xy 208.28 121.92)
+			(xy 207.01 111.76) (xy 208.28 111.76)
 		)
 		(stroke
 			(width 0)
@@ -5323,16 +5327,6 @@
 	)
 	(wire
 		(pts
-			(xy 175.26 116.84) (xy 175.26 124.46)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e67ad9d7-e371-550e-802c-96463748f58d")
-	)
-	(wire
-		(pts
 			(xy 68.58 142.24) (xy 69.85 142.24)
 		)
 		(stroke
@@ -5343,13 +5337,23 @@
 	)
 	(wire
 		(pts
-			(xy 196.85 111.76) (xy 208.28 111.76)
+			(xy 196.85 111.76) (xy 196.85 121.92)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "e93ee5a4-0dd6-5083-b57e-b5d3a2fbd40e")
+	)
+	(wire
+		(pts
+			(xy 196.85 121.92) (xy 208.28 121.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4e7e5a63-f4e3-4130-94e0-f37eeaab39e5")
 	)
 	(wire
 		(pts
@@ -5380,16 +5384,6 @@
 			(type default)
 		)
 		(uuid "eba65a29-2426-5d22-be25-f6088c1023be")
-	)
-	(wire
-		(pts
-			(xy 175.26 116.84) (xy 208.28 116.84)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ebcf7b56-cd12-587e-804d-5ee2972b2425")
 	)
 	(wire
 		(pts
@@ -5433,7 +5427,7 @@
 	)
 	(wire
 		(pts
-			(xy 198.12 119.38) (xy 198.12 130.81)
+			(xy 198.12 114.3) (xy 198.12 130.81)
 		)
 		(stroke
 			(width 0)
@@ -5511,6 +5505,16 @@
 		)
 		(uuid "1d2cfc73-6863-475e-b7fc-899929cc0c5f")
 	)
+	(label "3V3"
+		(at 205.74 116.84 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "1d3cf79c-d616-42ae-9013-9e848803afde")
+	)
 	(label "5V_REG"
 		(at 66.04 40.64 180)
 		(effects
@@ -5542,7 +5546,7 @@
 		(uuid "3c9bb572-4509-48d9-aeb0-367c79833d8e")
 	)
 	(label "MCU_TX"
-		(at 207.01 121.92 180)
+		(at 207.01 111.76 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -7107,6 +7111,84 @@
 			(project "serial-bus-servo-hub"
 				(path "/1476b8f5-6e92-47af-86c4-94b08e04e3ce"
 					(reference "#PWR11")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 200.66 119.38 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files no)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "5c5349a5-d5ee-43fa-b2f2-aa883f75f302")
+		(property "Reference" "#PWR17"
+			(at 200.66 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 195.6562 119.38 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 200.66 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 200.66 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 200.66 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "a209d82f-66cd-45d2-b408-c5a69db41e0b")
+		)
+		(instances
+			(project "serial-bus-servo-hub"
+				(path "/1476b8f5-6e92-47af-86c4-94b08e04e3ce"
+					(reference "#PWR17")
 					(unit 1)
 				)
 			)
@@ -9832,84 +9914,6 @@
 			(project "serial-bus-servo-hub"
 				(path "/1476b8f5-6e92-47af-86c4-94b08e04e3ce"
 					(reference "C3")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 175.26 124.46 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board no)
-		(in_pos_files no)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "efdbeb9d-5360-5aa6-ae3e-fe0cce1b9979")
-		(property "Reference" "#PWR09"
-			(at 175.26 124.46 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 175.26 128.397 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 175.26 124.46 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 175.26 124.46 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 175.26 124.46 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "c1955320-97be-5953-a400-f539b1a1a5c7")
-		)
-		(instances
-			(project "serial-bus-servo-hub"
-				(path "/1476b8f5-6e92-47af-86c4-94b08e04e3ce"
-					(reference "#PWR09")
 					(unit 1)
 				)
 			)
